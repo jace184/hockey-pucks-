@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cgmkecr5r10r8"]
+
+[ext_resource type="Texture2D" uid="uid://tjh182mywxh6" path="res://BMCY219417-removebg-preview.png" id="1_3j8lq"]
+[ext_resource type="Script" uid="uid://cwxqvn04lg3cs" path="res://sound.gd" id="1_7ywqe"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7ywqe"]
+radius = 157.02638
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tdv2v"]
+radius = 21.0
+
+[node name="sound" type="CharacterBody2D" unique_id=1297917888]
+script = ExtResource("1_7ywqe")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=802902907]
+position = Vector2(1.1920929e-07, 2.3841858e-07)
+scale = Vector2(0.36799997, 0.31000003)
+texture = ExtResource("1_3j8lq")
+
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=1873576955]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=892757834]
+shape = SubResource("CircleShape2D_7ywqe")
+debug_color = Color(0.9999998, 0.0091635175, 0.06634987, 0.41960785)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1070608162]
+shape = SubResource("CircleShape2D_tdv2v")

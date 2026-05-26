@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cpy2pcyhpy4l"]
+
+[ext_resource type="Script" uid="uid://ckpxxp6647qk6" path="res://puck.gd" id="1_yp62o"]
+[ext_resource type="Texture2D" uid="uid://tjh182mywxh6" path="res://BMCY219417-removebg-preview.png" id="2_iriaq"]
+[ext_resource type="AudioStream" uid="uid://kpnwi0cjmtb2" path="res://denielcz-bamboo-whoosh-429156.mp3" id="3_iriaq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_utpqa"]
+radius = 41.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tsgt7"]
+radius = 9.055386
+
+[node name="Puck" type="CharacterBody2D" unique_id=2007880834]
+motion_mode = 1
+script = ExtResource("1_yp62o")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=454353332]
+position = Vector2(5.9604645e-08, 2.3841858e-07)
+scale = Vector2(0.276, 0.28599998)
+texture = ExtResource("2_iriaq")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1290330311]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1747227387]
+shape = SubResource("CircleShape2D_utpqa")
+debug_color = Color(0.9999997, 0.012436264, 0.048550397, 0.41960785)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=342712909]
+shape = SubResource("CircleShape2D_tsgt7")
+
+[node name="beep" type="AudioStreamPlayer" parent="." unique_id=271577037]
+stream = ExtResource("3_iriaq")
